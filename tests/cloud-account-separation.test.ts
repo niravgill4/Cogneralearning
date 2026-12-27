@@ -201,7 +201,7 @@ test("server-wide Copilot and Grok sign-ins are not offered to accounts", async 
 		assert.equal(as("user_a", () => native.nativeSubscriptionConnected("xai")), false);
 		assert.deepEqual(as("user_a", () => native.nativeSubscriptionModels()), []);
 		await assert.rejects(as("user_a", () => webSubscriptionRequest("lh:subscriptions", "snapshot", {})));
-		const headers = { host: "localhost:3000", origin: "http://localhost:3000", "sec-fetch-site": "same-origin", "x-learnharness-subscriptions": "1", "content-type": "application/json" };
+		const headers = { host: "localhost:3000", origin: "http://localhost:3000", "sec-fetch-site": "same-origin", "x-cognera-subscriptions": "1", "content-type": "application/json" };
 		const control = (command: unknown) => subscriptionControlsResponse(new Request("http://localhost:3000/api/subscriptions", { method: "POST", headers, body: JSON.stringify(command) }));
 		assert.equal((await control({ providerId: "xai", op: "disconnect" })).status, 403);
 		assert(fs.readFileSync(path.join(root, "xai-credentials.json"), "utf8").includes("fixture-operator-xai"));

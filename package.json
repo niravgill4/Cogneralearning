@@ -1,13 +1,13 @@
 {
-	"name": "learnharness",
+	"name": "cognera",
 	"version": "0.6.1",
 	"license": "AGPL-3.0-only",
 	"author": {
 		"name": "Amos Blomqvist",
 		"email": "255718537+amosblomqvist@users.noreply.github.com"
 	},
-	"homepage": "https://github.com/amosblomqvist/learnharness",
-	"desktopName": "learnharness.desktop",
+	"homepage": "https://github.com/niravgill4/Cognera",
+	"desktopName": "cognera.desktop",
 	"description": "Cognera is an adaptive learning workspace for teaching, practice, and connected knowledge.",
 	"type": "module",
 	"private": true,

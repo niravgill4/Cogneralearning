@@ -155,7 +155,7 @@ describe("proxy", () => {
 
 	it("keeps the desktop path unchanged: the secret decides, not Host or Origin", async () => {
 		await withEnv({ LH_DESKTOP_SERVER: "1", LH_DESKTOP_API_SECRET: secret, LH_ALLOWED_HOSTS: undefined }, async () => {
-			const viaGateway = await proxy(new NextRequest("http://mymac.local:4747/api/chats", { method: "POST", headers: { "x-learnharness-desktop": secret } }));
+			const viaGateway = await proxy(new NextRequest("http://mymac.local:4747/api/chats", { method: "POST", headers: { "x-cognera-desktop": secret } }));
 			assert.equal(viaGateway.headers.get("x-middleware-next"), "1");
 			assert.equal((await proxy(new NextRequest("http://127.0.0.1:3000/api/chats", { method: "POST" }))).status, 403);
 		});

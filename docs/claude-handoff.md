@@ -4,7 +4,7 @@
 
 The owner wants Claude to take over development of Cognera. This handoff is a map of the public repository and its documentation, not a transcript of previous conversations. **The previous ChatGPT conversation was unavailable**, so its instructions, decisions, unfinished work, and acceptance criteria are unknown. Ask the owner for the relevant conversation or their next priority. Do not invent continuity.
 
-The inspected repository is [niravgill4/LearnHarness](https://github.com/niravgill4/LearnHarness), default branch `main`. The earlier code snapshot was `79e4942495929957977c1476e64b8d4d71d7cc8e` (2026-11-22); the initial handoff was merged in `a0f72b024714633cda45bf60598c6a31d7fa3c40`. Recheck the current head, branch, worktree, pull requests, and CI before relying on this document. Repository facts below were inspected on 2026-12-23, not continuously verified.
+The inspected repository is [niravgill4/Cognera](https://github.com/niravgill4/Cognera), default branch `main`. The earlier code snapshot was `79e4942495929957977c1476e64b8d4d71d7cc8e` (2026-11-22); the initial handoff was merged in `a0f72b024714633cda45bf60598c6a31d7fa3c40`. Recheck the current head, branch, worktree, pull requests, and CI before relying on this document. Repository facts below were inspected on 2026-12-23, not continuously verified.
 
 The handoff itself does not authorize accessing private learning records, running real provider calls, deploying, publishing releases, enabling billing, changing credentials, or changing the product direction. Obtain the owner's authorization for consequential actions.
 
@@ -19,7 +19,7 @@ The handoff itself does not authorize accessing private learning records, runnin
 
 ## Product and experience
 
-Cognera is an adaptive AI learning workspace derived from [LearnHarness](https://github.com/amosblomqvist/learnharness), licensed AGPL-3.0. Its public repository and npm package retain the LearnHarness name in several identifiers; the user-facing documentation calls the product Cognera. See [README](../README.md), [PRODUCT](../PRODUCT.md), [DESIGN](../DESIGN.md), and [LICENSE](../LICENSE).
+Cognera is an adaptive AI learning workspace derived from [LearnHarness](https://github.com/amosblomqvist/learnharness), licensed AGPL-3.0. The repository, package and internal identifiers were renamed to Cognera on 2026-12-27; the few that still carry the original name are the upstream credits, the saved custom-provider binding key, and an already-applied migration comment. `LH_` environment variables also keep their prefix. See [README](../README.md), [PRODUCT](../PRODUCT.md), [DESIGN](../DESIGN.md), and [LICENSE](../LICENSE).
 
 The documented main journeys are:
 
@@ -141,7 +141,7 @@ Select focused tests for the actual change, then broaden for shared behavior or 
 
 ### CI observations at handoff
 
-On 2026-12-23, the [CI run for the inspected code head](https://github.com/niravgill4/LearnHarness/actions/runs/45071703270) showed failure overall. Its standalone jobs for Linux, macOS and Windows were successful; the quality job passed typecheck, its test step was marked cancelled, and lint was skipped. This does not establish why the test step was cancelled or whether tests/lint would pass. Runs on the later documentation branch and merge commit were queued when inspected. Check current Actions and job logs before drawing conclusions; no checks were run locally for this handoff.
+On 2026-12-23, the [CI run for the inspected code head](https://github.com/niravgill4/Cognera/actions/runs/45071703270) showed failure overall. Its standalone jobs for Linux, macOS and Windows were successful; the quality job passed typecheck, its test step was marked cancelled, and lint was skipped. This does not establish why the test step was cancelled or whether tests/lint would pass. Runs on the later documentation branch and merge commit were queued when inspected. Check current Actions and job logs before drawing conclusions; no checks were run locally for this handoff.
 
 ## Releases and deployment
 
