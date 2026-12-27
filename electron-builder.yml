@@ -189,6 +189,6 @@ publish:
   # upload; publishing happens at release time (GH_TOKEN + --publish).
   - provider: github
     owner: niravgill4
-    repo: Cognera
+    repo: Cogneralearning
     # All three CI jobs contribute assets; only the owner publishes it.
     releaseType: draft
