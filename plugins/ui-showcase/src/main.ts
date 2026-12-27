@@ -1,4 +1,4 @@
-import type { PluginFrontendContext, PluginSurfaceTarget, PluginUi } from "learnharness-plugin-api";
+import type { PluginFrontendContext, PluginSurfaceTarget, PluginUi } from "cognera-plugin-api";
 import { Scope } from "./dom.ts";
 import { mountGallery } from "./gallery.ts";
 import { openSurfaceDemo } from "./surfaces.ts";

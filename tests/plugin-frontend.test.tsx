@@ -717,7 +717,7 @@ describe("plugin frontend surface and native importer", () => {
 		assert.equal(help.contains(document.querySelector('[data-testid="plugin-authoring-help"]')), false);
 		const download = document.querySelector('[data-testid="download-plugin-authoring"]')!;
 		assert.equal(download.tagName, "A");
-		assert.equal(download.getAttribute("href"), "/plugin-authoring/learnharness-plugins.zip");
+		assert.equal(download.getAttribute("href"), "/plugin-authoring/cognera-plugins.zip");
 		assert.equal(download.hasAttribute("download"), true);
 		assert.equal(document.querySelector('[data-testid="plugin-authoring-help"]')?.querySelectorAll("p").length, 1);
 		assert.equal(document.querySelector('[data-testid="plugin-authoring-help"] p')?.textContent, "Download the authoring skill for your coding agent.");

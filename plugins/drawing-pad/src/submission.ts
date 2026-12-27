@@ -1,4 +1,4 @@
-import type { PluginSubmission } from "learnharness-plugin-api";
+import type { PluginSubmission } from "cognera-plugin-api";
 import type { exportSheet } from "./capture.ts";
 type Image = Awaited<ReturnType<typeof exportSheet>>;
 

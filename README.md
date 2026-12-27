@@ -9,7 +9,7 @@
   <a href="#how-cognera-works">How it works</a> ·
   <a href="#run-locally">Run locally</a> ·
   <a href="docs/README.md">Documentation</a> ·
-  <a href="https://github.com/niravgill4/LearnHarness/issues">Issues</a>
+  <a href="https://github.com/niravgill4/Cognera/issues">Issues</a>
 </p>
 
 Cognera turns a question or a set of study materials into an interactive lesson. It checks what you already understand, builds from there, and asks you to use what you’ve learned. You can revisit your notes, practice problems, and connections across sessions.
@@ -29,8 +29,8 @@ Cognera turns a question or a set of study materials into an interactive lesson.
 Use Node 26 for the same setup as CI.
 
 ```bash
-git clone https://github.com/niravgill4/LearnHarness.git
-cd LearnHarness
+git clone https://github.com/niravgill4/Cognera.git
+cd Cognera
 npm ci
 npm run plugins:setup
 npm run dev
@@ -42,6 +42,6 @@ For checks, development configuration, or desktop packaging, see [Development](d
 
 ## Contribute
 
-Report bugs and suggest improvements through [this repository’s issue tracker](https://github.com/niravgill4/LearnHarness/issues). See [Contributing](CONTRIBUTING.md) for development guidelines and [Security](SECURITY.md) for private reporting.
+Report bugs and suggest improvements through [this repository’s issue tracker](https://github.com/niravgill4/Cognera/issues). See [Contributing](CONTRIBUTING.md) for development guidelines and [Security](SECURITY.md) for private reporting.
 
 Cognera builds on [LearnHarness](https://github.com/amosblomqvist/learnharness). See [LICENSE](LICENSE) for the AGPL-3.0 terms.

@@ -6,7 +6,7 @@ Cognera handles model credentials, sign-in sessions, study materials, and learni
 
 **Do not open a public issue, pull request, or Discord post for a security problem.**
 
-Use [GitHub’s private vulnerability reporting form](https://github.com/niravgill4/LearnHarness/security/advisories/new) if it is available. Otherwise, contact the repository owner privately and ask for a secure way to share the details.
+Use [GitHub’s private vulnerability reporting form](https://github.com/niravgill4/Cognera/security/advisories/new) if it is available. Otherwise, contact the repository owner privately and ask for a secure way to share the details.
 
 A useful report includes:
 

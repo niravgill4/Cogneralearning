@@ -12,7 +12,7 @@ Plugins are the intended home for optional capabilities that do not belong in co
 
 ## Before starting
 
-Check [existing issues](https://github.com/niravgill4/LearnHarness/issues) and [pull requests](https://github.com/niravgill4/LearnHarness/pulls) for related work. For a feature proposal, explain the problem, the proposed behavior, and relevant alternatives in an issue before beginning a large change.
+Check [existing issues](https://github.com/niravgill4/Cognera/issues) and [pull requests](https://github.com/niravgill4/Cognera/pulls) for related work. For a feature proposal, explain the problem, the proposed behavior, and relevant alternatives in an issue before beginning a large change.
 
 ## Pull requests
 
