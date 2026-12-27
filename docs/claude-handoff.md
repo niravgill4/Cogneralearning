@@ -19,7 +19,7 @@ The handoff itself does not authorize accessing private learning records, runnin
 
 ## Product and experience
 
-Cognera is an adaptive AI learning workspace derived from [LearnHarness](https://github.com/amosblomqvist/learnharness), licensed AGPL-3.0. The repository, package and internal identifiers were renamed to Cognera on 2026-12-27; the few that still carry the original name are the upstream credits, the desktop app ID and update source, the saved custom-provider binding key, and an already-applied migration comment. `LH_` environment variables also keep their prefix. See [README](../README.md), [PRODUCT](../PRODUCT.md), [DESIGN](../DESIGN.md), and [LICENSE](../LICENSE).
+Cognera is an adaptive AI learning workspace derived from [LearnHarness](https://github.com/amosblomqvist/learnharness), licensed AGPL-3.0. The repository, package and internal identifiers were renamed to Cognera on 2026-12-27; the few that still carry the original name are the upstream credits, the saved custom-provider binding key, and an already-applied migration comment. `LH_` environment variables also keep their prefix. See [README](../README.md), [PRODUCT](../PRODUCT.md), [DESIGN](../DESIGN.md), and [LICENSE](../LICENSE).
 
 The documented main journeys are:
 
